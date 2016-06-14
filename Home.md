@@ -1,4 +1,4 @@
-#include <allegro.h>
+`#include <allegro.h>
 #include <cstdlib>
 #include <time.h>
 #include "matriz.h"
@@ -178,3 +178,4 @@ int main(){
     return 0;
 }
 END_OF_MAIN();
+`
